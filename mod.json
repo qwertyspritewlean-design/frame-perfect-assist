@@ -1,0 +1,51 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "local.frame-perfect-assist",
+	"name": "Frame Perfect Assist",
+	"version": "v1.0.0",
+	"developer": "You",
+	"description": "Forgives clicks that are a few frames early or late on orbs and jumps.",
+	"tags": ["gameplay", "cheat"],
+	"settings": {
+		"enabled": {
+			"name": "Enabled",
+			"description": "Turn the assist on or off.",
+			"type": "bool",
+			"default": true
+		},
+		"intensity": {
+			"name": "Intensity",
+			"description": "How many frames (at 60 FPS, about 17 ms each) a click can be early or late and still count. 0 = off, 10 = very forgiving.",
+			"type": "int",
+			"default": 3,
+			"min": 0,
+			"max": 10,
+			"control": {
+				"slider": true,
+				"arrows": true,
+				"input": true
+			}
+		},
+		"early-buffer": {
+			"name": "Forgive early clicks",
+			"description": "If you click slightly before an orb or before landing, the click is held and fires as soon as it would work.",
+			"type": "bool",
+			"default": true
+		},
+		"late-orbs": {
+			"name": "Forgive late orb clicks",
+			"description": "If you click just after leaving an orb you didn't use, the orb still activates.",
+			"type": "bool",
+			"default": true
+		},
+		"coyote-jump": {
+			"name": "Forgive late jumps off edges",
+			"description": "Cube, ball, robot and spider can still jump for a few frames after walking off a block.",
+			"type": "bool",
+			"default": true
+		}
+	}
+}
